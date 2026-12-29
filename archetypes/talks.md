@@ -6,8 +6,8 @@ speakers: []            # имена папок из content/persons/
 hosts: []
 language: ru            # ru | en
 day: 1                  # номер дня из data/conference.yaml
-start: 2027-02-27T16:00:00+07:00   # местное (новосибирское) время
-end: 2027-02-27T17:00:00+07:00
+start: 2027-03-26T16:00:00+07:00   # местное (новосибирское) время
+end: 2027-03-26T17:00:00+07:00
 track: 1                # номер трека (зала) из data/conference.yaml
 hall: Большой конференц-зал
 summary: ""
